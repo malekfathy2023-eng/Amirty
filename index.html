@@ -8,14 +8,14 @@
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{background:#000;color:#fff;overflow:hidden}
-  .stage{height:100vh;position:relative;display:flex;align-items:center;justify-content:center;background:#000;overflow:hidden}
+  .stage{height:100dvh;position:relative;display:flex;align-items:center;justify-content:center;background:#000;overflow:hidden}
   canvas{width:min(100vw,720px);max-height:100vh;height:auto;display:block}
-  .for-text{position:absolute;left:0;width:100%;bottom:4.5%;text-align:center;z-index:3;opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s ease;pointer-events:none}
+  .for-text{position:absolute;left:0;width:100%;bottom:9%;text-align:center;z-index:3;opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s ease;pointer-events:none}
   .for-text.show{opacity:1;transform:translateY(0)}
   .for-text.rise{transform:translateY(-36vh);transition:opacity 1.2s ease,transform 1.8s ease}
   .for-text.fade{opacity:0}
-  .for-text small{display:block;font-family:'Great Vibes',cursive;font-style:italic;font-size:44px;line-height:1}
-  .for-text h1{font-family:'Great Vibes',cursive;font-style:italic;font-size:84px;font-weight:400;line-height:1.15}
+  .for-text small{display:block;font-family:'Great Vibes',cursive;font-style:italic;font-size:36px;line-height:1}
+  .for-text h1{font-family:'Great Vibes',cursive;font-style:italic;font-size:68px;font-weight:400;line-height:1.15}
   .message{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 18px;opacity:0;pointer-events:none;transition:opacity 1.6s ease;z-index:4}
   .message.show{opacity:1;pointer-events:auto}
   .message h2{font-family:'Great Vibes',cursive;font-style:italic;font-size:64px;font-weight:400;margin-bottom:12px}
